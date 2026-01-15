@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Bautizo de Valeria</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Playfair Display', serif;
+      background: #ffffff;
+      color: #9c7a6b;
+      text-align: center;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: auto;
+      padding: 20px;
+    }
+
+    img {
+      max-width: 100%;
+      border-radius: 16px;
+      animation: fadeIn 1.5s ease;
+    }
+
+    .phrase {
+      font-size: 20px;
+      margin: 40px 0;
+      animation: fadeIn 2s ease;
+    }
+
+    .info {
+      font-size: 20px;
+      line-height: 1.8;
+      margin: 30px 0;
+      animation: fadeIn 2s ease;
+    }
+
+    .buttons a {
+      display: inline-block;
+      margin: 10px;
+      padding: 12px 20px;
+      background: #d8a3b5;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 25px;
+      font-size: 16px;
+      transition: transform 0.3s;
+    }
+
+    .buttons a:hover {
+      transform: scale(1.1);
+      background: #c58fa1;
+    }
+
+    .decor {
+      width: 140px;
+      margin: 20px;
+      animation: float 3s ease-in-out infinite;
+    }
+
+    .decor-container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    @keyframes fadeIn {
+      from {opacity: 0;}
+      to {opacity: 1;}
+    }
+
+    @keyframes float {
+      0% {transform: translateY(0);}
+      50% {transform: translateY(-10px);}
+      100% {transform: translateY(0);}
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <!-- CRUZ NUEVA -->
+    <div class="decor-container">
+      <img src="cruz.jpg" class="decor" alt="Cruz floral">
+    </div>
+
+    <!-- FRASE -->
+    <div class="phrase">
+      "Hoy recibo la bendición de Dios y comienzo mi camino de fe rodeada de amor."
+    </div>
+
+    <!-- IMAGEN INVITACIÓN -->
+    <img src="invitacion.png" alt="Invitación Bautizo">
+
+    <!-- INFORMACIÓN -->
+    <div class="info">
+      📅 <strong>Fecha:</strong> 17/01/2026 <br>
+      ⏰ <strong>Hora:</strong> 4:00 PM <br><br>
+
+      ⛪ <strong>Lugar:</strong> Parroquia Madre de Cristo <br>
+      🎉 <strong>Recepción:</strong> Jr. Lima 493 - La Esperanza
+    </div>
+
+    <!-- BOTONES -->
+    <div class="buttons">
+      <a href="https://maps.app.goo.gl/etJ2aLcWkh4FMfA98" target="_blank">
+        📍 Ver Iglesia
+      </a>
+
+      <a href="https://maps.app.goo.gl/wa1fgyPveigrjv4V9" target="_blank">
+        🎉 Ver Recepción
+      </a>
+    </div>
+
+  </div>
+
+</body>
+</html>
